@@ -1,0 +1,11 @@
+{
+  "app": "Aebon Purple Diary",
+  "version": "1.0.0",
+  "releaseDate": "2026-12-10",
+  "timezone": "Asia/Seoul",
+  "technology": "HTML + CSS + JavaScript (no build step)",
+  "firstPlanningYear": 2027,
+  "cloudConfigured": false,
+  "cloudBackend": "Supabase",
+  "entry": "index.html"
+}
